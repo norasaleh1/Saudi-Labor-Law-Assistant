@@ -3,8 +3,11 @@
 </p>
 
 # Saudi Labor Law Assistant
-**[Try SANAD - Saudi Labor Law Assistant](https://saudi-labor-law-assistant.replit.app)**
-### Transforming complex Saudi labor regulations into structured, searchable, and AI-ready legal knowledge.
+## 🔗 Try SANAD Live
+
+**[Open the SANAD Web App ↗](https://saudi-labor-law-assistant.replit.app)**
+
+Ask questions about Saudi Labor Law in Arabic and explore the relevant legal articles behind each answer.### Transforming complex Saudi labor regulations into structured, searchable, and AI-ready legal knowledge.
 
 The **Saudi Labor Law Assistant** project is a data science and Arabic legal NLP project that transforms Saudi Labor Law content into structured **Question–Answer (Q&A)** data. The project was designed to make legal information easier to access, analyze, search, and use in intelligent legal assistance systems.
 
